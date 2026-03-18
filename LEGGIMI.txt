@@ -1,0 +1,14 @@
+Sono stati impostati 4 gruppi di attività pianificate (in copia pronta per l'importazione In cartella "cronjob"), per l'aggiornamento e il caricamento delle giacenze via FTP su sito, dove saranno gestito da un cronjob remoto.
+I gruppi A e B vengono avviati rispettivamente alle 13:30 e alle 13:50
+I gruppi C e D vengono avviati rispettivamente alle 18:50 e alle 19:10
+B e D sono dei safe copy, in caso andassero storti A e C.
+B4 cancella il file giornaliero in modo da consentire la ripetizione serale, dato che tutti gli scripts verificano che non esista già il file giacenze AAAA-MM-GG.xlsx
+S chiude Due e spegne il PC
+
+Ogni gruppo chiama uno script:
+1 - Chiama avviso.py che mette l'alert rosso sullo schermo (si chiude da solo dopo 5 minuti)
+2 - Chiama apri_due.py che massimizza Due e lo porta in primo piano
+3 - Chiama giacenze.ahk che esegue tutti i clic necessari per l'esportazione e infine chiama upload_ftp.py che carica in FTP sul sito
+4 - Chiama cancella_oggi.py (eseguito solo all'ora di pranzo) che cancella il file creato in modo da poter essere creato di nuovo la sera
+
+Nella cartella "utility" c'è trova_coordinate.py che serve per leggere le coordinate del mouse in una determinata posizione

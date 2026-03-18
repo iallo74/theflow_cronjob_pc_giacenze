@@ -1,0 +1,4 @@
+2026-03-18 17:01:49.944761 - Avvio upload FTP
+2026-03-18 17:01:49.944950 - File cercato: C:\Users\Utente\Documents\GIACENZE SITO\giacenze 2026-03-18.xlsx
+2026-03-18 17:01:49.945118 - File trovato: 902880 byte
+2026-03-18 17:01:51.780817 - Upload completato!
