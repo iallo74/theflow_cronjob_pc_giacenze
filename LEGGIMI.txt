@@ -6,9 +6,17 @@ B4 cancella il file giornaliero in modo da consentire la ripetizione serale, dat
 S chiude Due e spegne il PC
 
 Ogni gruppo chiama uno script:
+# - Disatttiva lo schermo
+0 - Riaccede allo schermo
 1 - Chiama avviso.py che mette l'alert rosso sullo schermo (si chiude da solo dopo 5 minuti)
 2 - Chiama apri_due.py che massimizza Due e lo porta in primo piano
 3 - Chiama giacenze.ahk che esegue tutti i clic necessari per l'esportazione e infine chiama upload_ftp.py che carica in FTP sul sito
 4 - Chiama cancella_oggi.py (eseguito solo all'ora di pranzo) che cancella il file creato in modo da poter essere creato di nuovo la sera
 
 Nella cartella "utility" c'è trova_coordinate.py che serve per leggere le coordinate del mouse in una determinata posizione
+
+
+N.B. 
+- Abbiamo dovuto gestire giacenze.ahk con i cronjob perché chiamato manualmente non clicca da nessuna parte
+- Non possiamo gestire lo sblocco automatico de monitor perché ci sono 2 utente e il sistema chiede un'interazione con il pulsante "Accedi", cosa non permessa da .ahk
+- Per queste ragioni ho dovuto togliere #, 0 e 1

@@ -14,7 +14,7 @@ CARTELLA = r"C:\Users\Utente\Documents\GIACENZE SITO"
 DATA_OGGI = datetime.date.today().strftime("%Y-%m-%d")
 NOME_FILE = f"giacenze {DATA_OGGI}.xlsx"
 PERCORSO_FILE = os.path.join(CARTELLA, NOME_FILE)
-DURATA_SECONDI = 15 * 60  # 15 minuti
+DURATA_SECONDI = 2 * 60 * 60  # 3 ore
 
 
 
